@@ -1,0 +1,25 @@
+.hero { position: relative; max-width: 1440px; min-height: 640px; margin: auto; padding: 82px 6.25% 35px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; overflow: hidden; }
+.copy { z-index: 1; padding-bottom: 48px; }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+.title { margin: 24px 0 18px; font-size: clamp(62px, 7.4vw, 108px); line-height: .91; letter-spacing: -.075em; font-weight: 650; }
+.title em { color: #777e63; font-family: Georgia, serif; font-weight: 400; }
+.lead { max-width: 380px; color: #696b63; font-size: 15px; line-height: 1.7; }
+.actions { display: flex; align-items: center; gap: 18px; margin-top: 30px; }
+.cta { padding: 15px 19px; border-radius: 999px; background: var(--ink); color: white; font-size: 12px; font-weight: 700; }
+.cta span { margin-left: 18px; color: var(--lime); }
+.note { color: var(--muted); font-size: 11px; }
+.art { position: relative; justify-self: end; width: min(100%, 490px); aspect-ratio: 1 / 1.03; border-radius: 48% 48% 12px 12px; background: #e7e4da; overflow: hidden; }
+.sun { position: absolute; width: 44%; aspect-ratio: 1; border-radius: 50%; background: var(--lime); top: 11%; left: 28%; }
+.orbit { position: absolute; width: 76%; height: 76%; left: 12%; top: 12%; border: 1px solid rgba(32,35,31,.18); border-radius: 50%; }
+.shape { position: absolute; width: 54%; height: 69%; left: 23%; bottom: 10%; }
+.personHead { position: absolute; width: 22%; aspect-ratio: 1; left: 38%; top: 8%; border-radius: 50%; background: var(--coral); }
+.personBody { position: absolute; width: 31%; height: 52%; left: 34%; top: 26%; border-radius: 48% 48% 30% 30%; transform: rotate(-20deg); background: #52694e; }
+.personLeg { position: absolute; width: 78%; height: 15%; left: 3%; bottom: 7%; border-radius: 50%; transform: rotate(-20deg); background: #222820; box-shadow: 120px -28px 0 -7px #222820; }
+.sticker { position: absolute; right: 7%; top: 17%; display: grid; place-items: center; width: 82px; height: 82px; border-radius: 50%; background: var(--coral); color: var(--ink); font-size: 10px; font-weight: 800; line-height: 1.1; text-align: center; transform: rotate(12deg); }
+.sticker b { position: absolute; right: -5px; top: -8px; font-size: 23px; }
+.caption { position: absolute; bottom: 20px; left: 22px; color: #62645d; font-size: 9px; letter-spacing: .12em; }
+.bottom { position: absolute; bottom: 32px; left: 6.25%; right: 6.25%; display: flex; align-items: center; justify-content: space-between; color: #85867e; font-size: 9px; letter-spacing: .15em; }
+.bottom a { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #d5d2c9; border-radius: 50%; color: var(--ink); font-size: 17px; }
+@media (max-width: 768px) { .hero { min-height: 0; padding: 64px 6% 82px; grid-template-columns: 1fr; gap: 42px; } .copy { padding-bottom: 0; } .title { font-size: clamp(62px, 13vw, 88px); } .art { justify-self: center; width: min(100%, 460px); } .bottom { left: 6%; right: 6%; bottom: 20px; } }
+@media (max-width: 420px) { .hero { padding-top: 48px; gap: 30px; } .title { font-size: 60px; } .lead { font-size: 14px; } .actions { align-items: flex-start; flex-direction: column; gap: 12px; } .sticker { width: 68px; height: 68px; font-size: 9px; } }

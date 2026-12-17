@@ -1,0 +1,8 @@
+.header { max-width: 1440px; margin: auto; padding: 22px 6.25%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 800; letter-spacing: .13em; }
+.mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--ink); color: var(--lime); font-size: 20px; letter-spacing: -.08em; }
+.nav { display: flex; gap: 36px; color: #65675f; font-size: 13px; }
+.nav a:hover, .contact:hover { opacity: .7; }
+.contact { padding: 12px 17px; border: 1px solid #d5d2c9; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.contact span { margin-left: 10px; }
+@media (max-width: 600px) { .header { padding: 16px 5%; } .nav { display: none; } .contact { padding: 10px 12px; font-size: 11px; } }

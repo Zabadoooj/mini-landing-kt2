@@ -1,0 +1,4 @@
+.footer { max-width: 1440px; margin: auto; padding: 27px 6.25%; border-top: 1px solid #dedbd2; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 800; letter-spacing: .12em; }.brand span { display: grid; width: 27px; height: 27px; place-items: center; border-radius: 50%; background: var(--ink); color: var(--lime); font-size: 17px; }
+.footer p, .footer small, .links { color: #77796f; font-size: 10px; }.links { display: flex; gap: 18px; }.links a:hover { color: var(--ink); }
+@media (max-width: 700px) { .footer { padding: 24px 6%; flex-wrap: wrap; }.footer p { order: 2; width: 100%; margin: 0; }.links { gap: 12px; }.footer small { font-size: 8px; } }
